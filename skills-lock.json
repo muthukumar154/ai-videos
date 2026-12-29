@@ -1,0 +1,252 @@
+{
+  "skills": {
+    "animate": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/animate/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "anti-slop": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/anti-slop/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "app-screens": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/app-screens/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "audio-design": {
+      "commit": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1",
+      "computedHash": "8574824c9f4f5ff5ab5e9cf4de4ee156f7e38eb2dacf41802cd908e21d26c7f7",
+      "skillPath": "skills/disciplines/audio-design/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "blender-film": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/blender-film/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "blender-modeling": {
+      "commit": "a2634b588e80265e796aa53f8ab178d75105c2af",
+      "computedHash": "f3586d7918fc2f3795aaec3b7e4bc2704df0a6a755dd0659104626dc7dd75cbd",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/blender-modeling/SKILL.md",
+      "source": "RobLe3/cc-blender-skill",
+      "sourceType": "github"
+    },
+    "blender-motion-state-inspection": {
+      "commit": "7959e91ab49718f7e82f63915193404b93ea316a",
+      "computedHash": "1d765ea4375bd3bd0051dcc534a95d11db305c19ebf80e3de17040c15c12d64a",
+      "installMode": "copy",
+      "skillPath": "skills/blender-motion-state-inspection/SKILL.md",
+      "source": "affaan-m/ECC",
+      "sourceType": "github"
+    },
+    "brand-from-link": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/brand-from-link/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "brand-identity": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/brand-identity/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "cinematic-3d": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/cinematic-3d/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "creative-director": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/creative-director/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "digital-content-creator": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/digital-content-creator/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "film-craft": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/film-craft/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "film-drafts": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/film-drafts/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "guided-demo": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/guided-demo/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "c23529366248399aa3afdb03d913b29ec8e9e538",
+      "computedHash": "fed99438cf08f5acc7ff06605e2e16340ef1a94b847853ed45c191606119b2d1",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "c23529366248399aa3afdb03d913b29ec8e9e538",
+      "computedHash": "2a7ec2e31836c825b26b9d8e3323c7503a3645e049afa6511460b8c174a76b76",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "c23529366248399aa3afdb03d913b29ec8e9e538",
+      "computedHash": "e42dc988157fc59f9ec9f0b0cc4b8e6b597519970b0c845ffa035920cbeda06a",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "logo-design": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/logo-design/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "c23529366248399aa3afdb03d913b29ec8e9e538",
+      "computedHash": "2642575a474ad9cc8cfd7a1cb492be079c03058e7902bc831f1cdd915b37381f",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "photo-to-hero-shot": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/photo-to-hero-shot/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "physics-scenes": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/physics-scenes/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "poster-generator": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/poster-generator/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "promo-video": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/promo-video/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "c23529366248399aa3afdb03d913b29ec8e9e538",
+      "computedHash": "731a6f58d42bccd0dbc5c44e4f33d14447a012a1bf0d33f642b9d4805e5e3f9f",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "screen-capture": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/screen-capture/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "screen-rebuild": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/screen-rebuild/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "screenshot-styles": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/screenshot-styles/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "shot-moves": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/shot-moves/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "slide-deck": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/slide-deck/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "social-design": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/social-design/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "sound-and-assets": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/sound-and-assets/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "video-studio": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/video-studio/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "video-use": {
+      "commit": "7cce2a190c7316c955d58e1d2e90e9ba7079ddcd",
+      "installMode": "copy",
+      "skillPath": "skills/video-use/SKILL.md",
+      "source": "AntoJebi7/Digital-Content-Creator",
+      "sourceType": "github"
+    },
+    "viral-instagram-reels": {
+      "commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "computedHash": "197aacf0ea300a651d1b77e281c9b8fa29be62046f133119098e84fb56b9b5a5",
+      "skillPath": "skills/viral-instagram-reels/SKILL.md",
+      "source": "vyralcontent/content-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

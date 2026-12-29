@@ -1,0 +1,477 @@
+{
+ "duration": 60,
+ "width": 1080,
+ "height": 1920,
+ "type": "promo",
+ "audience": "first",
+ "events": [
+  {
+   "in": 0,
+   "settled": 0.03,
+   "leave": 1.53,
+   "kind": "text",
+   "text": "2:07 am",
+   "px": 190,
+   "idea": "2:07 am"
+  },
+  {
+   "in": 1.8,
+   "settled": 2.03,
+   "leave": 3.6,
+   "kind": "text",
+   "text": "I build",
+   "px": 142,
+   "idea": "I build"
+  },
+  {
+   "in": 1.97,
+   "settled": 2.2,
+   "leave": 3.6,
+   "kind": "text",
+   "text": "the agent",
+   "px": 142,
+   "idea": "the agent"
+  },
+  {
+   "in": 2.13,
+   "settled": 2.33,
+   "leave": 3.6,
+   "kind": "text",
+   "text": "that answers.",
+   "px": 142,
+   "idea": "that answers."
+  },
+  {
+   "in": 5.93,
+   "settled": 6.2,
+   "leave": 7.33,
+   "kind": "text",
+   "text": "Kumar",
+   "px": 345,
+   "idea": "Kumar"
+  },
+  {
+   "in": 7.7,
+   "settled": 8,
+   "leave": 9.43,
+   "kind": "text",
+   "text": "2025",
+   "px": 411,
+   "idea": "2025"
+  },
+  {
+   "in": 8,
+   "settled": 8.3,
+   "leave": 9.4,
+   "kind": "text",
+   "text": "to 2026",
+   "px": 247,
+   "idea": "to 2026"
+  },
+  {
+   "in": 9.73,
+   "settled": 9.97,
+   "leave": 15.47,
+   "kind": "text",
+   "text": "40+",
+   "px": 400,
+   "idea": "40+"
+  },
+  {
+   "in": 10.17,
+   "settled": 10.4,
+   "leave": 15.47,
+   "kind": "text",
+   "text": "connectors built",
+   "px": 118,
+   "idea": "connectors built"
+  },
+  {
+   "in": 10.5,
+   "settled": 10.73,
+   "leave": 15.47,
+   "kind": "text",
+   "text": "Backend intern, Smackcoders",
+   "px": 62,
+   "idea": "Backend intern, Smackcoders"
+  },
+  {
+   "in": 15.73,
+   "settled": 15.97,
+   "leave": 18.1,
+   "kind": "text",
+   "text": "WhatsApp sales agent,",
+   "px": 86,
+   "idea": "WhatsApp sales agent,"
+  },
+  {
+   "in": 15.73,
+   "settled": 15.97,
+   "leave": 18.1,
+   "kind": "text",
+   "text": "built in n8n",
+   "px": 86,
+   "idea": "built in n8n"
+  },
+  {
+   "in": 18.53,
+   "settled": 18.8,
+   "leave": 20.57,
+   "kind": "text",
+   "text": "274",
+   "px": 400,
+   "idea": "274"
+  },
+  {
+   "in": 18.7,
+   "settled": 18.93,
+   "leave": 20.6,
+   "kind": "text",
+   "text": "nodes, 11 AI agents",
+   "px": 104,
+   "idea": "nodes, 11 AI agents"
+  },
+  {
+   "in": 20.97,
+   "settled": 21.2,
+   "leave": 23.2,
+   "kind": "text",
+   "text": "229",
+   "px": 400,
+   "idea": "229"
+  },
+  {
+   "in": 21.13,
+   "settled": 21.37,
+   "leave": 23.2,
+   "kind": "text",
+   "text": "nodes, clinic reminders",
+   "px": 86,
+   "idea": "nodes, clinic reminders"
+  },
+  {
+   "in": 23.43,
+   "settled": 23.67,
+   "leave": 25,
+   "kind": "text",
+   "text": "MovieCast",
+   "px": 150,
+   "idea": "MovieCast"
+  },
+  {
+   "in": 23.47,
+   "settled": 23.73,
+   "leave": 25,
+   "kind": "text",
+   "text": "Built in React",
+   "px": 62,
+   "idea": "Built in React"
+  },
+  {
+   "in": 25.37,
+   "settled": 25.6,
+   "leave": 26.93,
+   "kind": "text",
+   "text": "Online store",
+   "px": 150,
+   "idea": "Online store"
+  },
+  {
+   "in": 25.4,
+   "settled": 25.67,
+   "leave": 26.93,
+   "kind": "text",
+   "text": "React and MongoDB",
+   "px": 62,
+   "idea": "React and MongoDB"
+  },
+  {
+   "in": 27.3,
+   "settled": 27.53,
+   "leave": 29,
+   "kind": "text",
+   "text": "Employee system",
+   "px": 112,
+   "idea": "Employee system"
+  },
+  {
+   "in": 27.33,
+   "settled": 27.6,
+   "leave": 29,
+   "kind": "text",
+   "text": "React and Prisma",
+   "px": 62,
+   "idea": "React and Prisma"
+  },
+  {
+   "in": 29.2,
+   "settled": 29.47,
+   "leave": 30.73,
+   "kind": "text",
+   "text": "AI hotel",
+   "px": 132,
+   "idea": "AI hotel"
+  },
+  {
+   "in": 29.2,
+   "settled": 29.47,
+   "leave": 30.73,
+   "kind": "text",
+   "text": "sales agent",
+   "px": 132,
+   "idea": "sales agent"
+  },
+  {
+   "in": 29.27,
+   "settled": 29.5,
+   "leave": 30.73,
+   "kind": "text",
+   "text": "Team project at StejasSYS",
+   "px": 50,
+   "idea": "Team project at StejasSYS"
+  },
+  {
+   "in": 31.13,
+   "settled": 31.4,
+   "leave": 32.67,
+   "kind": "text",
+   "text": "Checks live",
+   "px": 132,
+   "idea": "Checks live"
+  },
+  {
+   "in": 31.13,
+   "settled": 31.4,
+   "leave": 32.67,
+   "kind": "text",
+   "text": "rooms",
+   "px": 132,
+   "idea": "rooms"
+  },
+  {
+   "in": 33.07,
+   "settled": 33.33,
+   "leave": 34.43,
+   "kind": "text",
+   "text": "Sends",
+   "px": 132,
+   "idea": "Sends"
+  },
+  {
+   "in": 33.07,
+   "settled": 33.33,
+   "leave": 34.43,
+   "kind": "text",
+   "text": "the quote",
+   "px": 132,
+   "idea": "the quote"
+  },
+  {
+   "in": 34.83,
+   "settled": 35.07,
+   "leave": 36.53,
+   "kind": "text",
+   "text": "Takes",
+   "px": 132,
+   "idea": "Takes"
+  },
+  {
+   "in": 34.83,
+   "settled": 35.07,
+   "leave": 36.53,
+   "kind": "text",
+   "text": "the booking",
+   "px": 132,
+   "idea": "the booking"
+  },
+  {
+   "in": 36.93,
+   "settled": 37.2,
+   "leave": 38.5,
+   "kind": "text",
+   "text": "5 booking",
+   "px": 132,
+   "idea": "5 booking"
+  },
+  {
+   "in": 36.93,
+   "settled": 37.2,
+   "leave": 38.5,
+   "kind": "text",
+   "text": "engines",
+   "px": 132,
+   "idea": "engines"
+  },
+  {
+   "in": 38.87,
+   "settled": 39.13,
+   "leave": 40.3,
+   "kind": "text",
+   "text": "Staff can step",
+   "px": 126,
+   "idea": "Staff can step"
+  },
+  {
+   "in": 38.87,
+   "settled": 39.13,
+   "leave": 40.3,
+   "kind": "text",
+   "text": "in any time",
+   "px": 126,
+   "idea": "in any time"
+  },
+  {
+   "in": 40.8,
+   "settled": 41.03,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "It answers from the",
+   "px": 100,
+   "idea": "It answers from the"
+  },
+  {
+   "in": 40.8,
+   "settled": 41.03,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "hotel’s own files",
+   "px": 100,
+   "idea": "hotel’s own files"
+  },
+  {
+   "in": 43.47,
+   "settled": 43.5,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "Breakfast is",
+   "px": 144,
+   "idea": "Breakfast is"
+  },
+  {
+   "in": 43.47,
+   "settled": 43.5,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "7 to 10:30.",
+   "px": 144,
+   "idea": "7 to 10:30."
+  },
+  {
+   "in": 43.67,
+   "settled": 43.77,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "Draft",
+   "px": 72,
+   "idea": "Draft"
+  },
+  {
+   "in": 44.43,
+   "settled": 44.57,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "Verify",
+   "px": 72,
+   "idea": "Verify"
+  },
+  {
+   "in": 45.2,
+   "settled": 45.33,
+   "leave": 46.43,
+   "kind": "text",
+   "text": "Escalate",
+   "px": 72,
+   "idea": "Escalate"
+  },
+  {
+   "in": 46.47,
+   "settled": 46.93,
+   "leave": 48.1,
+   "kind": "text",
+   "text": "Backend",
+   "px": 179,
+   "idea": "Backend"
+  },
+  {
+   "in": 48.33,
+   "settled": 48.63,
+   "leave": 50.03,
+   "kind": "text",
+   "text": "AI and agents",
+   "px": 163,
+   "idea": "AI and agents"
+  },
+  {
+   "in": 50.27,
+   "settled": 50.57,
+   "leave": 51.97,
+   "kind": "text",
+   "text": "Data and web",
+   "px": 164,
+   "idea": "Data and web"
+  },
+  {
+   "in": 52.2,
+   "settled": 52.5,
+   "leave": 53.87,
+   "kind": "text",
+   "text": "Tools I use",
+   "px": 178,
+   "idea": "Tools I use"
+  },
+  {
+   "in": 55.3,
+   "settled": 55.63,
+   "leave": 59.97,
+   "kind": "text",
+   "text": "Muthu",
+   "px": 272,
+   "idea": "Muthu"
+  },
+  {
+   "in": 55.5,
+   "settled": 55.8,
+   "leave": 59.97,
+   "kind": "text",
+   "text": "Kumar",
+   "px": 302,
+   "idea": "Kumar"
+  },
+  {
+   "in": 55.73,
+   "settled": 55.93,
+   "leave": 59.97,
+   "kind": "text",
+   "text": "Backend and",
+   "px": 80,
+   "idea": "Backend and"
+  },
+  {
+   "in": 55.73,
+   "settled": 55.93,
+   "leave": 59.97,
+   "kind": "text",
+   "text": "full-stack engineer",
+   "px": 81,
+   "idea": "full-stack engineer"
+  },
+  {
+   "in": 56,
+   "settled": 56.17,
+   "leave": 59.97,
+   "kind": "text",
+   "text": "Open to roles",
+   "px": 62,
+   "idea": "Open to roles"
+  },
+  {
+   "in": 56.2,
+   "settled": 56.37,
+   "leave": 59.97,
+   "kind": "text",
+   "text": "linkedin.com/in/muthu-kumar-065623428",
+   "px": 47,
+   "idea": "linkedin.com/in/muthu-kumar-065623428"
+  }
+ ]
+}

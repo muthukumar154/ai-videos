@@ -1,0 +1,109 @@
+scene_bar,beat,second,file,level_db_vs_song,aligned_by,hits,peak_dbfs
+0,0.1,0.048,notification-attention-soft.wav,-3,on,1,-13.8
+0,2.067,1.000,time-clock.wav,-9,on,1,-14.7
+0,2.1,1.016,breath-whoosh.wav,-7,peak,1,-17.9
+0,3.4,1.645,impact-medium-soft.wav,-3,on,1,-10.6
+0,4.133,2.000,time-clock.wav,-9,on,1,-14.5
+0,4.4,2.129,impact-deep-soft.wav + impactplank-medium-001.ogg,-3,on,1,-14.9
+0,6.2,3.000,time-clock.wav,-9,on,1,-14.3
+0,7.93,3.837,abstract-movement-riser.wav,-3,peak,1,-10.0
+2,0,3.871,cinematic-slam-big.wav,0,on,1,-7.0
+2,0,3.871,deep-sub-drop.wav,-4,on,1,-13.4
+2,1.25,4.476,impactplank-medium-001.ogg + impactmetal-heavy-001.ogg + impactwood-heavy-000.ogg + stones-01.ogg,-1,on,1,-7.0
+2,2.25,4.960,impactplank-medium-001.ogg + impactmetal-heavy-001.ogg + impactwood-heavy-000.ogg + stones-01.ogg,-1,on,1,-7.0
+2,3.25,5.444,impactplank-medium-001.ogg + impactmetal-heavy-001.ogg + impactwood-heavy-000.ogg + stones-01.ogg,-1,on,1,-7.0
+2,4.25,5.927,impactplank-medium-001.ogg + impactmetal-heavy-001.ogg + impactwood-heavy-000.ogg + stones-01.ogg,-1,on,1,-7.0
+2,5.25,6.411,impactplank-medium-001.ogg + impactmetal-heavy-001.ogg + impactwood-heavy-000.ogg + stones-01.ogg,-1,on,1,-7.0
+2,10.2,8.806,big-whoosh-swipe.wav,-6,peak,1,-12.6
+2,17.5,12.339,plugs: click-latch-medium.wav + click-snap-medium.wav + data-tick.wav + mechanical-latch-light.wav + mechanical-shutter-light.wav + mechanical-switch-light.wav,-5,swell,40,-9.0
+2,23.93,15.450,reverse-whoosh-long-strong.wav,-5,peak,1,-12.7
+8,0.5,15.726,thuds: impactplank-medium-000.ogg + impactplank-medium-001.ogg + stones-01.ogg,-4,swell,9,-9.0
+8,0.6,15.774,bass-rumble-medium.wav,-3,swell,1,-10.2
+8,3,16.935,wind.m4a,-9,swell,1,-12.5
+8,5.9,18.339,whoosh-for-whip-zoom.wav,-4,peak,1,-13.1
+8,7.2,18.968,boom-hit-soft.wav + impactwood-heavy-001.ogg,-3,on,1,-10.7
+8,10.6,20.613,clatter: 76-highwoodblock.wav + crisp-block-click.wav + impactplank-medium-000.ogg + sfx100v2-stones-01.ogg + stones-02.ogg + wood-hit-01.ogg,-5,swell,46,-9.0
+8,11.7,21.145,impactwood-heavy-000.ogg + bookclose.ogg,-2,on,1,-8.0
+8,15.92,23.187,accelerating-cinematic-riser.wav,-4,peak,1,-12.3
+12,2.75,24.556,doorhdwr-short-door-latch-cs-usc.wav,-5,on,1,-10.0
+12,2.97,24.663,dooropen-1.ogg,-7,peak,1,-12.2
+12,3.25,24.798,impactplank-medium-000.ogg + door-close-1.wav,-5,on,1,-10.0
+12,4.1,25.210,fast-cloth-whoosh.wav,-6,peak,1,-10.0
+12,6.75,26.492,doorhdwr-short-door-latch-cs-usc.wav,-5,on,1,-10.0
+12,6.97,26.598,dooropen-1.ogg,-7,peak,1,-12.6
+12,7.25,26.734,impactplank-medium-000.ogg + door-close-1.wav,-5,on,1,-10.0
+12,8.1,27.145,air-whoosh.wav,-6,peak,1,-10.0
+12,10.75,28.427,doorhdwr-short-door-latch-cs-usc.wav,-5,on,1,-10.0
+12,10.97,28.534,dooropen-1.ogg,-7,peak,1,-11.7
+12,11.25,28.669,impactplank-medium-000.ogg + door-close-1.wav,-5,on,1,-10.0
+12,11.88,28.974,reverse-whoosh-medium-soft.wav,-6,peak,1,-13.3
+15,0.4,29.226,whoosh-medium-soft.wav,-5,peak,1,-11.6
+15,3.7,30.823,swipe-medium-soft.wav,-6,peak,1,-13.4
+15,4.2,31.065,bell-ding.wav,-4,on,1,-10.0
+15,5.6,31.742,lights: light-switch-click-off.wav + light-switch-click.wav + mechanical-switch-light.wav,-5,swell,15,-10.0
+15,8.5,33.145,plastic-swipe-whoosh.wav,-6,peak,1,-10.0
+15,9.4,33.581,card-place-2.wav,-4,on,1,-10.0
+15,9.85,33.798,bamboo-swing-transition.wav,-9,peak,1,-17.7
+15,13.1,35.371,book-place.wav + impactwood-heavy-001.ogg,-3,on,1,-10.0
+15,13.2,35.419,confirm-ui-chime.wav,-6,on,1,-10.0
+15,16.3,36.919,move-zoom-out.wav,-5,peak,1,-12.5
+15,16.8,37.161,mechanical-switch-light.wav,-5,on,1,-8.0
+15,17.3,37.403,click-snap-medium.wav,-5,on,1,-8.0
+15,17.8,37.645,click-latch-medium.wav,-5,on,1,-8.0
+15,18.3,37.887,mechanical-switch-light.wav,-5,on,1,-8.0
+15,18.8,38.129,click-snap-medium.wav,-5,on,1,-8.0
+15,20.2,38.806,pop-medium-bubble.wav,-4,on,1,-10.0
+15,21.5,39.435,low-bubble-pop.wav,-2,on,1,-10.0
+15,23.92,40.606,reverse-whoosh-long-soft.wav,-4,peak,1,-12.5
+21,1.9,41.565,paper-flutter-2.wav,-8,swell,1,-13.3
+21,1.9,41.565,pages: book-page-flip.wav + foley-paper-slide.wav + paper-01.ogg + paper-flutter.wav,-5,swell,13,-11.6
+21,5.5,43.306,reverse-whoosh.wav,-5,peak,1,-13.6
+21,5.6,43.355,confirmation-001.wav,-4,on,1,-17.7
+21,6.5,43.790,book-place.wav + impactwood-heavy-001.ogg,-4,on,1,-11.8
+21,7.75,44.395,book-place.wav + impactwood-heavy-001.ogg,-4,on,1,-12.5
+21,9.0,45.000,book-place.wav + impactwood-heavy-001.ogg,-4,on,1,-11.5
+21,11.5,46.210,swish-soft.wav,-6,peak,1,-15.4
+24,0,46.452,cinematic-drum-big.wav,0,on,1,-7.0
+24,0,46.452,bass-sub-drop-medium.wav,-4,on,1,-13.9
+24,0.35,46.621,wood-hit-01.ogg + impactplank-medium-000.ogg,-2,on,1,-8.0
+24,0.778,46.828,76-highwoodblock.wav,-7,on,1,-10.5
+24,1.25,47.056,crisp-block-click.wav,-7,on,1,-10.5
+24,1.722,47.285,77-lowwoodblock.wav,-7,on,1,-10.5
+24,2.193,47.513,76-highwoodblock.wav,-7,on,1,-10.5
+24,2.665,47.741,crisp-block-click.wav,-7,on,1,-10.5
+24,3.137,47.969,77-lowwoodblock.wav,-4,on,1,-8.0
+24,3.608,48.198,76-highwoodblock.wav,-7,on,1,-10.5
+24,4.08,48.426,crisp-block-click.wav,-4,on,1,-8.0
+24,4.552,48.654,77-lowwoodblock.wav,-7,on,1,-10.5
+24,5.024,48.882,76-highwoodblock.wav,-4,on,1,-8.0
+24,5.495,49.111,crisp-block-click.wav,-7,on,1,-10.5
+24,5.967,49.339,77-lowwoodblock.wav,-4,on,1,-8.0
+24,6.439,49.567,76-highwoodblock.wav,-7,on,1,-10.5
+24,6.91,49.795,crisp-block-click.wav,-4,on,1,-8.0
+24,7.382,50.024,77-lowwoodblock.wav,-7,on,1,-10.5
+24,7.854,50.252,76-highwoodblock.wav,-4,on,1,-8.0
+24,8.325,50.480,crisp-block-click.wav,-7,on,1,-10.5
+24,8.797,50.708,77-lowwoodblock.wav,-7,on,1,-10.5
+24,9.269,50.937,76-highwoodblock.wav,-7,on,1,-10.5
+24,9.741,51.165,crisp-block-click.wav,-7,on,1,-10.5
+24,10.212,51.393,77-lowwoodblock.wav,-7,on,1,-10.5
+24,10.684,51.621,76-highwoodblock.wav,-7,on,1,-10.5
+24,11.156,51.850,crisp-block-click.wav,-7,on,1,-10.5
+24,11.627,52.078,77-lowwoodblock.wav,-7,on,1,-10.5
+24,12.099,52.306,76-highwoodblock.wav,-4,on,1,-8.0
+24,12.571,52.534,crisp-block-click.wav,-7,on,1,-10.5
+24,13.042,52.762,77-lowwoodblock.wav,-4,on,1,-8.0
+24,13.514,52.991,76-highwoodblock.wav,-7,on,1,-10.5
+24,13.986,53.219,crisp-block-click.wav,-4,on,1,-8.0
+24,14.458,53.447,77-lowwoodblock.wav,-7,on,1,-10.5
+24,14.929,53.675,76-highwoodblock.wav,-4,on,1,-8.0
+24,15.401,53.904,crisp-block-click.wav,-7,on,1,-10.5
+24,15.7,54.048,metal-button-press2.wav + impact-deep-soft.wav + click-latch-medium.wav,0,on,1,-7.0
+28,0.0,54.194,shimmer-long-soft.wav,-6,on,1,-14.5
+28,0.3,54.339,low-bubble-pop.wav,-3,on,1,-10.0
+28,3.4,55.839,boom-hit-soft.wav + impactplank-medium-001.ogg,-3,on,1,-9.7
+28,3.8,56.032,boom-hit-soft.wav + impactplank-medium-000.ogg,-2,on,1,-8.0
+28,4.2,56.226,wood-hit-01.ogg,-7,on,1,-11.6
+28,4.7,56.468,pop-medium-bubble.wav,-6,on,1,-13.5
+28,4.9,56.565,glockenspiel-chime.wav,-7,on,1,-19.3
+28,5.5,56.855,pop-medium-bubble.wav,-6,on,1,-13.0

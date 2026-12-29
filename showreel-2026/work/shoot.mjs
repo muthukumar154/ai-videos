@@ -1,0 +1,7 @@
+// Quick contact sheet: node work/shoot.mjs page.html out.jpg t1,t2,... [columns] [width]. Stops at the first page error.
+import { createRequire } from 'node:module'; import { execSync, spawnSync } from 'node:child_process'; import path from 'node:path'; import fs from 'node:fs';
+const [page, out, ts, col = 5, w = 380] = process.argv.slice(2), { chromium } = createRequire(execSync('npm root -g').toString().trim() + '/')('playwright'), b = await chromium.launch({ channel: 'chrome', args: ['--use-angle=metal', '--enable-gpu'] }), p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+p.on('pageerror', async (e) => { console.log('PAGE ERROR', e.stack.slice(0, 600)); process.exit(1); }); p.on('console', (m) => m.type() === 'error' && console.log(m.text().slice(0, 500)));
+await p.goto('file://' + encodeURI(path.resolve(page)) + '?render=1'); await p.waitForFunction('window.READY===true', null, { timeout: 30000 }); const d = fs.mkdtempSync(path.join(process.env.TMPDIR || '/tmp', 'sh')); let i = 0;
+for (const t of ts.split(',')) { const u = await p.evaluate((t) => { seek(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, +t); fs.writeFileSync(`${d}/${String(i++).padStart(3, '0')}.jpg`, Buffer.from(u.split(',')[1], 'base64')); }
+await b.close(); spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', `${d}/%03d.jpg`, '-frames:v', '1', '-vf', `scale=${w}:-1:flags=lanczos,tile=${col}x${Math.ceil(i / col)}:padding=6:color=gray`, out], { stdio: 'inherit' }); fs.rmSync(d, { recursive: true });

@@ -1,0 +1,3 @@
+import {createRequire} from 'node:module';import {execSync} from 'node:child_process';import fs from 'node:fs';
+const {chromium}=createRequire(execSync('npm root -g',{encoding:'utf8'}).trim()+'/x.js')('playwright');const b=await chromium.launch({channel:'chrome'});const p=await b.newPage();const src=fs.readFileSync('/private/tmp/claude-501/s/490845221440/scratchpad/store.js','utf8').split('\n');
+p.on('pageerror',e=>{for(const m of [...e.stack.matchAll(/js:(\d+):(\d+)/g)].slice(0,3))console.log(src[m[1]-1].slice(Math.max(0,m[2]-260),+m[2]+90),'\n----')});await p.goto('https://muthukumar154.github.io/ecommerce-frontend/');await p.waitForTimeout(1500);await b.close();
