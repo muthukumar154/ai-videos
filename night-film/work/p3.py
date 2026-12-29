@@ -1,0 +1,23 @@
+p='film/city.js';s=open(p).read()
+def r(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a[:110]); s=s.replace(a,b)
+r("const shopT = ['COFFEE'","let shopT, neonT;\nconst mkShops = () => ['COFFEE'"); r("const neonT = [['HOTEL'","const mkNeon = () => [['HOTEL'")
+r("export function build(A) {","export function build(A) { shopT = mkShops(); neonT = mkNeon();")
+r("bloom: .55, streak: .3, rough: .05","bloom: .3, rough: .05"); r("bloom: .5, streak: .3, rough: .05","bloom: .4, rough: .05"); r("bloom: .42, streak: .5","bloom: .42, streak: .2")
+r("m.position.set(27000, y,","m.position.set(36500, y,"); r("y = mix(-1200, 5200, k)","y = mix(1500, 14800, k)")
+r("pan = put(box(2030, 440, 44, 10, '#06090d'), 0, 0, 0)","pan = new THREE.Mesh(new THREE.BoxGeometry(2030, 440, 44), basic({ color: '#04070a' }))")
+# lamps and neon keep clear of the big signs
+r("for (let i = -3; i < LEN; i++) for (const sd of [-1, 1]) { const z = -i * ST + 500,","const GZ = [[5.6, 1], [8.8, 1], [13.6, -1], [24.6, 1]].map(([a, d]) => [-ST * a - 700, d]), clear = (z, n) => !GZ.some(([g, d]) => (z - g) * d > -300 && (z - g) * d < n); for (let i = -3; i < LEN; i++) for (const sd of [-1, 1]) { const z = -i * ST + 500,")
+r("w.add(pole, e, put(glow(520, 520, '#ff9d45', .3), sd * 800, 740, z + 20));","if (clear(z, 3300)) w.add(pole, e, put(glow(520, 520, '#ff9d45', .3), sd * 800, 740, z + 20));")
+r("if (R() < .72) neon(w, floor(R() * 8), sd * 850, 470 + R() * 170, z - 420 - R() * 700);","{ const nz = z - 420 - R() * 700; if (R() < .72 && clear(nz, 2300)) neon(w, floor(R() * 8), sd * 850, 470 + R() * 170, nz); }")
+r("3, '#1b2230', { roughness: .4 }","3, '#0c1018', { roughness: .55 }"); r("3, '#4a5364')","3, '#1c222d')")
+r("clouds: '120,150,195' }); moon(s, 6.5,","clouds: '120,150,195' }); s.add(new THREE.AmbientLight('#41639c', 1.1)); moon(s, 6.5,")
+r("moon(s, 5, [.5, .5, -.65])","moon(s, 2.6, [.5, .5, -.65])"); r("46000, -14000, 1500, 1.25)","46000, -14000, 1500, .6)"); r("60000, -9000, 260, .9)","60000, -9000, 260, .6)")
+r("plane(24000, 9000, 0,","plane(70000, 9000, 0,"); r("(R() - .5) * 15000, -2400","(R() - .5) * 21000, -2400"); r("i < 330;","i < 460;")
+r("'One message.', 400, 130","'One message.', 400, 205"); r("'My code answers.', 335, 130","'My code answers.', 335, 205")
+r("setScalar(.006 + .92 * k)","setScalar(.002 + .92 * k)"); r("cut({ from: 4, to: 8,","cut({ from: 4, to: 8, moments: 56,")
+open(p,'w').write(s)
+p='film/core.js';s=open(p).read(); r("export function render(scenes, t, N) {","export function render(scenes, t, N0) {"); r("gl.setRenderTarget(sum); gl.setClearColor(0, 1); gl.clear();\n","N = Math.max(N0, N0 >= 16 && S.moments || 0); gl.setRenderTarget(sum); gl.setClearColor(0, 1); gl.clear();\n")
+s=s.replace("end = S.cuts","end = S.cuts",1)
+open(p,'w').write(s)

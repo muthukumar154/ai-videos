@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.9">
+<resources>
+<format id="r1" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+<asset id="v0" name="01-the-door" start="0s" duration="168/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/01-the-door.mov"/></asset>
+<asset id="v1" name="02-the-town" start="0s" duration="96/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/02-the-town.mov"/></asset>
+<asset id="v2" name="03-the-graves" start="0s" duration="120/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/03-the-graves.mov"/></asset>
+<asset id="v3" name="04-the-school" start="0s" duration="96/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/04-the-school.mov"/></asset>
+<asset id="v4" name="05-the-count" start="0s" duration="144/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/05-the-count.mov"/></asset>
+<asset id="v5" name="06-the-knock" start="0s" duration="360/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/06-the-knock.mov"/></asset>
+<asset id="v6" name="07-all-of-them" start="0s" duration="120/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/07-all-of-them.mov"/></asset>
+<asset id="v7" name="08-the-bolt" start="0s" duration="72/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/08-the-bolt.mov"/></asset>
+<asset id="v8" name="09-the-stairs" start="0s" duration="192/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/09-the-stairs.mov"/></asset>
+<asset id="v9" name="10-the-terrace-door" start="0s" duration="120/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/10-the-terrace-door.mov"/></asset>
+<asset id="v10" name="11-the-terrace" start="0s" duration="144/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/11-the-terrace.mov"/></asset>
+<asset id="v11" name="12-the-tank-room" start="0s" duration="168/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/12-the-tank-room.mov"/></asset>
+<asset id="v12" name="13-the-key" start="0s" duration="120/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/13-the-key.mov"/></asset>
+<asset id="v13" name="14-title" start="0s" duration="120/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/14-title.mov"/></asset>
+<asset id="v14" name="15-credits" start="0s" duration="360/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/15-credits.mov"/></asset>
+<asset id="v15" name="16-black-bars" start="0s" duration="1920/24s" hasVideo="1" format="r1"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/16-black-bars.mov"/></asset>
+<asset id="a0" name="A1-voices" start="0s" duration="2472/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/A1-voices.wav"/></asset>
+<asset id="a1" name="A2-effects" start="0s" duration="2472/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/A2-effects.wav"/></asset>
+<asset id="a2" name="A3-atmosphere-music" start="0s" duration="2472/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/muthukumar/AI%20videos/last-head-count/resolve/media/A3-atmosphere-music.wav"/></asset>
+</resources>
+<library><event name="The Last Head Count"><project name="The Last Head Count v3">
+<sequence format="r1" duration="2472/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<asset-clip ref="v0" name="01-the-door" offset="0s" start="0s" duration="168/24s" format="r1" tcFormat="NDF">
+<asset-clip ref="v15" lane="1" name="16-black-bars" offset="0s" start="0s" duration="1920/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="a0" lane="-1" name="A1-voices" offset="0s" start="0s" duration="2472/24s" audioRole="dialogue"/>
+<asset-clip ref="a1" lane="-2" name="A2-effects" offset="0s" start="0s" duration="2472/24s" audioRole="effects"/>
+<asset-clip ref="a2" lane="-3" name="A3-atmosphere-music" offset="0s" start="0s" duration="2472/24s" audioRole="music"/>
+</asset-clip>
+<asset-clip ref="v1" name="02-the-town" offset="168/24s" start="0s" duration="96/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v2" name="03-the-graves" offset="264/24s" start="0s" duration="120/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v3" name="04-the-school" offset="384/24s" start="0s" duration="96/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v4" name="05-the-count" offset="480/24s" start="0s" duration="144/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v5" name="06-the-knock" offset="624/24s" start="0s" duration="360/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v6" name="07-all-of-them" offset="984/24s" start="0s" duration="120/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v7" name="08-the-bolt" offset="1104/24s" start="0s" duration="72/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v8" name="09-the-stairs" offset="1176/24s" start="0s" duration="192/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v9" name="10-the-terrace-door" offset="1368/24s" start="0s" duration="120/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v10" name="11-the-terrace" offset="1488/24s" start="0s" duration="144/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v11" name="12-the-tank-room" offset="1632/24s" start="0s" duration="168/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v12" name="13-the-key" offset="1800/24s" start="0s" duration="120/24s" format="r1" tcFormat="NDF"/>
+<gap name="Black" offset="1920/24s" start="0s" duration="72/24s"/>
+<asset-clip ref="v13" name="14-title" offset="1992/24s" start="0s" duration="120/24s" format="r1" tcFormat="NDF"/>
+<asset-clip ref="v14" name="15-credits" offset="2112/24s" start="0s" duration="360/24s" format="r1" tcFormat="NDF"/>
+</spine></sequence></project></event></library>
+</fcpxml>

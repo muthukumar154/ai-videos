@@ -1,0 +1,1 @@
+{ "private": true, "type": "module", "dependencies": { "three": "^0.180.0", "esbuild": "^0.25.0", "simple-icons": "^16.40.0", "@fontsource-variable/dm-sans": "^5.0.0", "@fontsource/instrument-serif": "^5.0.0" } }

@@ -1,0 +1,55 @@
+# system and installed packages
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# made by the scripts, can be rendered again
+**/exports/**/*.mp4
+**/film/film.html
+showreel-2026/film/v[0-9]*.html
+portfolio-film/film/v[0-9]*.html
+**/work/*.mp4
+**/work/*.parts/
+**/work/draft/
+**/looks/*.png
+last-head-count/render/
+last-head-count/resolve/media/
+
+# finished sound mixes, made by make_sound*.py
+**/audio/mix*.wav
+**/audio/effects-only*.wav
+**/audio/song-cut*.wav
+last-head-count/audio/trailer.wav
+last-head-count/audio/knock.wav
+last-head-count/story/*.wav
+last-head-count/story/voice/
+
+# large 3D models and textures: copied to the server separately
+last-head-count/assets/
+last-head-count/full-film/assets/
+*.blend
+*.blend1
+*.fbx
+*.glb
+
+# may be used in a film, but not shared as separate files
+showreel-2026/audio/deep-urban.mp3
+showreel-2026/audio/hazy-after-hours.mp3
+showreel-2026/audio/tech-house-vibes.mp3
+portfolio-film/audio/just-breath.mp3
+last-head-count/audio/sfx/dsgndron-*
+
+# made by others: install from github.com/AntoJebi7/Digital-Content-Creator
+.claude/skills/
+.claude/sources/
+.claude/styles/
+
+# unreleased story of the full film
+last-head-count/story/
+last-head-count/full-film/
+last-head-count/story.md

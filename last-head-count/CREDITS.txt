@@ -1,0 +1,20 @@
+Characters and movements: Microsoft Rocketbox, MIT licence (assets/people/ROCKETBOX-LICENSE.md)
+Surfaces and props: Poly Haven, CC0 (assets/surfaces/CREDITS.txt)
+
+Sketchfab models (version 2)
+CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/), resized and relit:
+- "Store_one" by krishna100 - https://sketchfab.com/3d-models/154838f051244a0fa57955ee8a2a451c
+- "Autorikshaw - Indian Tuk Tuk" by bhagathartworks - https://sketchfab.com/3d-models/5775d012693741008acff9dad410e92d
+- "old indian Village house" by nayan pachori - https://sketchfab.com/3d-models/376e23ca082649229171c6c46b6b9939
+- "old village house - indian game asset" by nayan pachori - https://sketchfab.com/3d-models/4d15eafa23a741c4acefa3f56cd88852
+- "Hindustan Ambassador" by rSquare - https://sketchfab.com/3d-models/a84ef7126b2b43adb7b4b28a4d42e5fb
+- "Vintage Bicycle" by VladNeko - https://sketchfab.com/3d-models/1795f6e907634afda88fdaf45f67b279
+- "Vintage Hurricane Lantern" by Chris Torres - https://sketchfab.com/3d-models/7ef16d15f5274ca3b2863c58bd5aed3e
+- "Coconut Palm" by evolveduk - https://sketchfab.com/3d-models/26e787f2ff2e4c0fb004c3b0210805a3
+Sketchfab Free Standard licence:
+- "Indian Man In Kurta" by Nodeaxis Interactive - https://sketchfab.com/3d-models/a7fcb7ce36984b1b860ac7e476033bb1
+- "Indian Woman in Saree" by Nodeaxis Interactive - https://sketchfab.com/3d-models/b5965a93b03440dea65160f7cbac1fc7
+CC Attribution 4.0, clothes and skin recoloured:
+- "Indian Teenager, Woman in Hoodie" by Nodeaxis Interactive - https://sketchfab.com/3d-models/3cffef3bcde9469aa3d1ad36755b363c
+- "indian man in pattern shirt" by Nodeaxis Interactive - https://sketchfab.com/3d-models/13b46cdd311043d7a460245276c9771b
+- "Indian Teenager" by Nodeaxis Interactive - https://sketchfab.com/3d-models/b2804b40f671431ca7b5cc53b239175e

@@ -1,0 +1,49 @@
+scene_bar,beat,second,file,level_db_vs_song,aligned_by,peak_dbfs
+0,6.0,3.871,button: metal-button-press2.wav + button-push-1.wav + impact-deep-soft.wav + click-latch-medium.wav,5,on,-9.0
+0,7.75,5.000,motor: loop-machine-01.ogg + wind.m4a,-6,swell,-17.1
+0,11.95,7.710,reverse-whoosh-long-strong.wav,3,peak,-10.0
+0,12,7.742,open_hall: cinematic-slam-massive.wav + impact-deep-soft.wav + impactplank-medium-001.ogg,0,on,-7.0
+0,15,9.677,wind.m4a,-11,swell,-16.5
+0,19.2,12.387,whoosh-medium-soft.wav,-8,peak,-13.3
+0,20,12.903,book-place.wav + card-place-2.wav,-7,on,-10.7
+0,20.2,13.032,impactwood-heavy-000.ogg + boom-hit-soft.wav,-5,on,-10.0
+0,20.6,13.290,impactwood-heavy-000.ogg + boom-hit-soft.wav,-4,on,-10.0
+7,5.6,21.677,plugs: click-latch-medium.wav + mechanical-switch-light.wav + click-snap-medium.wav + mechanical-latch-light.wav,-1,swell,-7.5
+7,10.6,24.903,mechanical-latch-light.wav + impactplank-medium-000.ogg + bookclose.ogg,-2,on,-9.2
+7,15.9,28.323,reverse-whoosh-long-soft.wav,-7,peak,-14.0
+11,4,30.968,nodes: data-tick.wav + mechanical-switch-light.wav,-8,swell,-13.0
+11,8.7,34.000,air-whoosh.wav,-9,peak,-10.0
+11,11.4,35.742,chord: made in code,-4,swell,-9.6
+11,19.9,41.226,reverse-whoosh-medium-soft.wav,-7,peak,-17.5
+16,0.3,41.484,low-bubble-pop.wav,-3,on,-10.0
+16,1.35,42.161,sheets: foley-paper-slide.wav + paper-01.ogg,-7,swell,-19.0
+16,5,44.516,scan: digital-scan-subtle.wav,-9,swell,-24.6
+16,6.6,45.548,glockenspiel-chime.wav,-3,on,-28.0
+16,8.8,46.968,short-pop.wav,-6,on,-14.6
+16,9.7,47.548,breath-whoosh.wav,-6,peak,-20.8
+20,1.0,52.258,pop-medium-bubble.wav,-6,on,-11.2
+20,3.2,53.677,short-pop.wav,-6,on,-10.6
+20,5.0,54.839,pop-medium-bubble.wav,-6,on,-10.9
+20,6.4,55.742,short-pop.wav,-6,on,-10.0
+20,10,58.065,apart: foley-glass-slide.wav + metal-skimmer-whoosh.wav,-7,swell,-15.0
+20,11.4,58.968,four_locks: click-snap-medium.wav + impactplank-medium-000.ogg,-5,on,-10.0
+20,12.5,59.677,light: glass-001.wav,-6.0,swell,-10.8
+20,13.5,60.323,light: glass-001.wav,-6.0,swell,-15.6
+20,14.5,60.968,light: glass-001.wav,-6.0,swell,-14.4
+20,15.5,61.613,light: glass-001.wav,-6.0,swell,-15.4
+20,16.5,62.258,light: glass-001.wav,-6.0,swell,-12.2
+20,17.5,62.903,light: glass-001.wav,-6.0,swell,-15.8
+20,18.5,63.548,light: glass-001.wav,-4.5,swell,-13.7
+20,19.5,64.194,light: glass-001.wav,-4.5,swell,-13.4
+20,21.9,65.742,foley-glass-slide.wav,-8,peak,-17.3
+20,22.8,66.323,mechanical-latch-light.wav + impactplank-medium-000.ogg + bookclose.ogg,-4,on,-10.0
+26,0.65,67.516,book-place.wav + impactplank-medium-000.ogg,-2,on,-7.5
+26,2.15,68.484,book-place.wav + impactplank-medium-000.ogg,-2,on,-8.3
+26,3.65,69.452,book-place.wav + impactplank-medium-000.ogg,-2,on,-7.5
+29,2.7,76.581,keys: mechanical-keyboard-click.wav + keyboard-key-1.wav + keyboard-letter-firm.wav + mechanical-keyboard-keystroke.wav + keyboard-key-2.wav + keyboard-letter-medium.wav + spacebar-keystroke.wav,-2,swell,-7.5
+29,8.0,80.000,run_key: metal-button-press2.wav + button-push-1.wav + impact-deep-soft.wav + click-latch-medium.wav,0,on,-7.5
+32,3.35,84.742,reverse-whoosh-long-strong.wav,1,peak,-13.7
+32,4.15,85.258,motor: loop-machine-01.ogg + wind.m4a,-5,swell,-15.7
+32,4.7,85.613,mechanical-latch-light.wav + impactplank-medium-000.ogg + bookclose.ogg,1,on,-10.0
+32,15.0,92.258,button: metal-button-press2.wav + button-push-1.wav + impact-deep-soft.wav + click-latch-medium.wav,5,on,-9.0
+32,18.9,94.774,swipe-medium-soft.wav,3,peak,-31.3

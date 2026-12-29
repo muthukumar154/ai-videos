@@ -1,0 +1,23 @@
+{
+ "flow": "54wWDm8NsOgvVE8WH0K7",
+ "model": "eleven_v4",
+ "voices": {
+  "father": "W4Vr6dzDL08b6bgCwmbO",
+  "wife": "chBM3yDFjv5lOWh6yX2D",
+  "meena": "nUX4UWK0Tf1qh5zvFZWR",
+  "crowd": "9j4TxkoGnIie2YNmmT7b"
+ },
+ "done": {
+  "01-father": 97,
+  "03-father": 51,
+  "04-father": 46,
+  "05-father": 59,
+  "15-father": 65,
+  "07-wife": 72,
+  "12-meena": 66,
+  "13-meena": 46,
+  "08-crowd": 72,
+  "11-crowd": 74
+ },
+ "todo": []
+}
